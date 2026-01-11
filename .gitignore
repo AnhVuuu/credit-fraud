@@ -1,12 +1,13 @@
-# Dữ liệu lớn và log CatBoost
+# Dữ liệu lớn và log
 input/
 catboost_info/
 *.csv
 *.zip
 *.parquet
 *.gz
+*.7z
 
-# File tạm của Jupyter
+# File tạm Jupyter
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
